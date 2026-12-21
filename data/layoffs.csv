@@ -1,13 +1,80 @@
 company,location,total_laid_off,date,percentage_laid_off,industry,source,stage,funds_raised,country,date_added
+Beyond Meat,Los Angeles,38.0,12/18/2026,0.07,Food,https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce,Post-IPO,122,United States,12/19/2026
+PowerSchool,Sacramento,,12/16/2026,,Education,https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12,Acquired,31,United States,12/19/2026
+Sitch,New York City,,12/16/2026,1.0,Consumer,https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12,Seed,9,United States,12/19/2026
+Vanta,SF Bay Area,,12/15/2026,0.16,Security,https://www.vanta.com/changes-to-vantas-team,Series D,516,United States,12/15/2026
+Radial,New York City,80.0,12/14/2026,,Healthcare,https://bhbusiness.com/2026/12/15/radial-lays-off-dozens-4-months-after-mindful-health-solutions-acquisition/,Series A,61,United States,12/19/2026
+PushPress,SF Bay Area,36.0,12/12/2026,0.3,Fitness,https://www.pushpress.com/blog/an-important-update-about-our-team,Series B,31,United States,12/14/2026
+Spotify,"Stockholm, Non-U.S.",400.0,12/9/2026,0.05,Media,https://www.reuters.com/business/world-at-work/spotify-cuts-5-its-jobs-2026-12-09/,Post-IPO,2100,Sweden,12/9/2026
+Moon Active,"Tel Aviv, Non-U.S.",200.0,12/9/2026,0.1,Consumer,https://www.calcalistech.com/ctechnews/article/3k4g03qhm,Unknown,425,Israel,12/14/2026
+IBM,"San Jose, Non-U.S.",230.0,12/8/2026,,Hardware,https://observador.cr/ibm-despide-230-personas-de-dos-unidades-de-negocio-en-costa-rica/,Post-IPO,,Costa Rica,12/14/2026
+Magic Leap,Miami,350.0,12/7/2026,,Consumer,https://www.bloomberg.com/news/articles/2026-12-07/magic-leap-cuts-jobs-as-saudi-bet-on-augmented-reality-falters,Series E,4100,United States,12/9/2026
+Miro,SF Bay Area,,12/7/2026,,Other,https://miro.com/blog/important-update-miro-team/,Acquired,476,United States,12/9/2026
+Anything,SF Bay Area,,12/6/2026,1.0,Product,https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/,Series A,19,United States,12/9/2026
+Vertex,Philadelphia,140.0,12/4/2026,0.08,Finance,https://www.sec.gov/Archives/edgar/data/1806837/000110465926136251/verx-20261204x8k.htm,Post-IPO,345,United States,12/14/2026
+Scale AI,SF Bay Area,,12/4/2026,,Data,https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12,Series E,602,United States,12/6/2026
+ASML,"Veldhoven, Non-U.S.",441.0,12/3/2026,,Hardware,https://www.thestar.com.my/tech/tech-news/2026/12/04/asml-to-cut-441-jobs-dutch-tech-unit-not-1300-as-was-earlier-announced,Post-IPO,,Netherlands,12/6/2026
+TechCrunch,SF Bay Area,,12/3/2026,,Media,https://talkingbiznews.com/media-news/editor-ayer-among-the-techcrunch-layoffs/,Acquired,,United States,12/6/2026
+Playtika,"Tel Aviv, Non-U.S.",375.0,12/2/2026,0.15,Consumer,https://www.calcalistech.com/ctechnews/article/jvh0ft127,Post-IPO,,Israel,12/2/2026
+Flock Safety,Atlanta,350.0,12/2/2026,0.28,Security,https://www.axios.com/2026/12/02/flock-safety-layoffs,Series I,1200,United States,12/2/2026
+Spinny,"Gurugram, Non-U.S.",50.0,12/2/2026,0.22,Transportation,https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/,Series E,513,India,12/6/2026
+Business Insider,New York City,,12/2/2026,0.25,Media,https://www.thewrap.com/media-platforms/journalism/business-insider-layoffs-christian-baesler-restructuring/,Acquired,56,United States,12/6/2026
+FiscalNote,Washington D.C.,,12/2/2026,0.17,Media,https://www.sec.gov/Archives/edgar/data/1823466/000119312526488322/d200007d8k.htm,Series D,50,United States,12/6/2026
+Knightscope,SF Bay Area,,12/2/2026,0.35,Hardware,https://www.sec.gov/Archives/edgar/data/1600983/000110465926133853/kscp-20261130x8k.htm,Post-IPO,107,United States,12/6/2026
+Cisco,SF Bay Area,182.0,12/1/2026,,Infrastructure,https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php,Post-IPO,2,United States,12/2/2026
+LinkedIn,SF Bay Area,70.0,12/1/2026,,Recruiting,https://www.sfchronicle.com/tech/article/linkedin-cisco-layoffs-22559272.php,Acquired,154,United States,12/2/2026
+Proposify,"Halifax, Non-U.S.",19.0,12/1/2026,,Sales,https://www.linkedin.com/posts/kyleracki_today-is-a-sad-day-at-proposify-we-said-share-7533284856445886464-uLR3/,Unknown,13,Canada,12/2/2026
+Amazon,Seattle,,12/1/2026,,Retail,https://www.reuters.com/legal/litigation/amazon-cuts-white-collar-jobs-across-units-company-hosts-flashy-aws-show-2026-12-01/,Post-IPO,8100,United States,12/2/2026
+PortSwigger,"Manchester, Non-U.S.",45.0,11/30/2026,0.25,Security,https://x.com/DafyddStuttard/status/2127797850570432868,Unknown,105,United Kingdom,12/2/2026
+Automattic,SF Bay Area,30.0,11/30/2026,,Other,https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/,Series E,986,United States,11/30/2026
+Teads,New York City,,11/30/2026,0.17,Marketing,https://www.sec.gov/Archives/edgar/data/1454938/000145493826000081/tead-20261130.htm,Acquired,123,United States,12/6/2026
+Rocket,"Mumbai, Non-U.S.",,11/29/2026,1.0,Product,https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/,Seed,26,India,11/29/2026
+SAP,"Walldorf, Non-U.S.",10000.0,11/27/2026,,Other,https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html,Post-IPO,1300,Germany,11/29/2026
+Swiggy,"Bengaluru, Non-U.S.",340.0,11/27/2026,,Food,https://www.moneycontrol.com/news/business/startup/swiggy-s-quick-commerce-arm-instamart-to-let-go-of-340-employees-amid-ai-push-14090143.html,Unknown,3600,India,11/29/2026
+74Software,"Annecy, Non-U.S.",350.0,11/26/2026,,Other,https://www.globenewswire.com/fr/news-release/2026/11/26/3410673/0/fr/74software-annonce-un-projet-de-mesures-d-optimisation-pour-accompagner-la-transformation-de-sbs.html,Post-IPO,,France,12/14/2026
+ECAM,San Antonio,89.0,11/25/2026,,Security,https://data.usatoday.com/see-which-companies-announced-mass-layoffs-closings/ecam-technologies-corp/tx-2026-00113/,Unknown,,United States,11/29/2026
+Skyscanner,"Edinburgh, Non-U.S.",150.0,11/23/2026,0.1,Travel,https://news.stv.tv/east-central/skyscanner-to-cut-around-150-jobs-as-more-holidaymakers-turn-to-ai-for-inspiration,Acquired,197,United Kingdom,11/29/2026
+Google,"Bengaluru, Non-U.S.",30.0,11/23/2026,,Consumer,https://x.com/GoogleCloud_IN/status/2124956253495472164,Post-IPO,26,India,11/29/2026
+Gopuff,Philadelphia,,11/23/2026,,Food,https://technical.ly/entrepreneurship/gopuff-lays-off-it-and-people-ops-workers/,Series H,3400,United States,11/29/2026
+Enphase Energy,SF Bay Area,320.0,11/20/2026,0.1,Energy,https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825,Post-IPO,116,United States,11/21/2026
+Calendly,Atlanta,77.0,11/20/2026,0.23,Other,Internal memo,Series B,351,United States,11/21/2026
+Crunchbase,SF Bay Area,67.0,11/19/2026,,Sales,https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php,Series D,106,United States,11/23/2026
+Kuda,"Lagos, Non-U.S.",40.0,11/19/2026,0.07,Finance,https://guardian.ng/business-services/rising-costs-push-kuda-to-cut-40-jobs-across-seven-countries/,Series B,91,Nigeria,11/22/2026
+Cisco,SF Bay Area,,11/19/2026,,Infrastructure,https://www.sdxcentral.com/news/cisco-lays-off-more-employees/,Post-IPO,2,United States,11/21/2026
+Tipalti,SF Bay Area,,11/18/2026,,Finance,https://www.calcalistech.com/ctechnews/article/3ou5lg6e7,Series F,565,United States,11/19/2026
+Yelp,SF Bay Area,,11/18/2026,0.05,Consumer,https://www.sec.gov/Archives/edgar/data/1345016/000134501626000077/yelp-20261118.htm,Post-IPO,56,United States,11/19/2026
+Bubble,New York City,,11/17/2026,,Product,https://www.linkedin.com/feed/update/urn:li:share:7528533406423613440/,Series A,106,United States,11/20/2026
+Intel,Sacramento,,11/17/2026,,Hardware,https://www.businessinsider.com/intel-layoffs-restructuring-ceo-lip-bu-tan-2026-11,Post-IPO,12,United States,11/19/2026
+Salesforce,SF Bay Area,,11/17/2026,,Sales,https://www.businessinsider.com/salesforce-starts-cutting-more-jobs-internal-messages-show-2026-11,Post-IPO,65,United States,11/19/2026
+Cellebrite,"Tel Aviv, Non-U.S.",1200.0,11/16/2026,,Other,https://www.calcalistech.com/ctechnews/article/c7953589s,Post-IPO,410,Israel,11/17/2026
+F-Secure,"Helsinki, Non-U.S.",108.0,11/16/2026,0.18,Security,https://investors.f-secure.com/en/releases?publicationId=50202938-34b2-46f9-925b-a3ed8cc1ca8a,Post-IPO,,Finland,11/18/2026
+GoHealth,Chicago,103.0,11/16/2026,,Healthcare,https://hoodline.com/2026/11/gohealth-to-cut-103-chicago-hq-jobs-after-a-6-6-billion-ipo/,Post-IPO,240,United States,11/17/2026
+Cardlytics,Atlanta,30.0,11/16/2026,0.15,Marketing,https://www.sec.gov/Archives/edgar/data/1666071/000162828026074161/cdlx-20261116.htm,Post-IPO,212,United States,11/21/2026
+Athenahealth,Boston,,11/16/2026,0.04,Healthcare,https://www.bostonglobe.com/2026/11/16/business/athenahealth-layoff-4-percent-bain-capital/,Acquired,40,United States,11/18/2026
+Mem,SF Bay Area,,11/16/2026,1.0,Consumer,https://get.mem.ai/blog/mem-is-shutting-down,Series A,30,United States,11/20/2026
+Intel,SF Bay Area,57.0,11/15/2026,,Hardware,https://www.sfchronicle.com/tech/article/crunchbase-intel-tech-layoffs-22540532.php,Post-IPO,12,United States,11/23/2026
+eToro,"Tel Aviv, Non-U.S.",,11/15/2026,,Finance,https://www.calcalistech.com/ctechnews/article/kz5juy6e0,Unknown,322,Israel,11/18/2026
+SpaceX,Starbase,60.0,11/13/2026,,Transportation,https://www.theinformation.com/articles/elon-musks-ai-group-guts-grok-video-generation-team?rc=o3z1tk,Post-IPO,,United States,11/17/2026
+MegaETH,SF Bay Area,,11/13/2026,0.2,Crypto,https://www.theblock.co/news/business/2026-11-13-megaeth-mega-layoffs-20-percent-restructuring-440206,Unknown,80,United States,11/29/2026
+Zupee,"New Delhi, Non-U.S.",,11/13/2026,1.0,Consumer,https://inc42.com/buzz/why-zupees-ai-pivot-was-a-smokescreen-for-its-shutdown/?login=1,Series B,121,India,11/17/2026
+Amdocs,St. Louis,3000.0,11/12/2026,0.1,Support,https://www.calcalistech.com/ctechnews/article/dp8busmx8,Post-IPO,,United States,11/17/2026
+Gainsight,SF Bay Area,270.0,11/12/2026,,Support,https://sg.finance.yahoo.com/news/exclusive-gainsight-cuts-270-jobs-123505342.html,Acquired,156,United States,11/17/2026
+Marvell Technology,SF Bay Area,,11/12/2026,,Manufacturing,https://www.calcalistech.com/ctechnews/article/dhvpsdrrq,Post-IPO,2000,United States,11/17/2026
 Qualcomm,"Bengaluru, Non-U.S.",1500.0,11/11/2026,,Hardware,https://timesofindia.indiatimes.com/business/india-business/qualcomm-layoffs-1500-employees-in-india-amid-restructuring/amp_articleshow/135741996.cms,Post-IPO,,India,11/14/2026
 Innoviz,"Tel Aviv, Non-U.S.",80.0,11/11/2026,0.2,Transportation,https://www.calcalistech.com/ctechnews/article/j23ch7kvd,Post-IPO,547,Israel,11/14/2026
 Polymarket,New York City,,11/11/2026,,Finance,https://www.reuters.com/business/polymarket-cuts-jobs-contracts-prediction-market-competition-heats-up-2026-11-11/,Series E,2300,United States,11/14/2026
+Uber Freight,SF Bay Area,80.0,11/10/2026,,Logistics,https://www.freightwaves.com/news/uber-freight-cuts-80-jobs-while-hiring-nearly-300-in-growth-push,Subsidiary,2700,United States,11/17/2026
 Val Town,New York City,,11/10/2026,1.0,Product,https://blog.val.town/winding-down,Seed,7,United States,11/14/2026
+Tripadvisor,Boston,275.0,11/9/2026,0.17,Travel,https://www.bostonglobe.com/2026/11/09/business/tripadvisor-ceo-departure-matt-goldberg/,Post-IPO,3,United States,12/19/2026
+Tastewise,New York City,100.0,11/9/2026,,Food,https://www.calcalistech.com/ctechnews/article/lfhxq98e6,Series B,72,United States,11/17/2026
+Axonius,New York City,66.0,11/9/2026,0.22,Security,https://www.calcalistech.com/ctechnews/article/9upwifo24,Series E,865,United States,11/17/2026
 Coursera,SF Bay Area,,11/9/2026,0.1,Education,https://ca.investing.com/news/stock-market-news/faa-orders-nationwide-ground-stop-citing-extraordinary-safety-concerns-4957787,Acquired,458,United States,11/14/2026
 Abridge,SF Bay Area,,11/6/2026,,Healthcare,https://www.modernhealthcare.com/health-tech/mh-abridge-layoffs-realignment-ai/,Series E,757,United States,11/7/2026
 ServiceNow,SF Bay Area,,11/6/2026,,Support,https://www.calcalistech.com/ctechnews/article/s1t03axtg,Post-IPO,84,United States,11/10/2026
 Bria,"Tel Aviv, Non-U.S.",20.0,11/5/2026,0.33,AI,https://www.calcalistech.com/ctechnews/article/5nu7gxmim,Series B,66,Israel,11/7/2026
+SoundHound,SF Bay Area,,11/5/2026,0.27,Other,https://cryptobriefing.com/soundhound-ai-cuts-27-percent-workforce/,Post-IPO,326,United States,11/18/2026
 Heidi Health,"Melbourne, Non-U.S.",108.0,11/4/2026,0.18,Healthcare,https://www.smh.com.au/technology/ai-start-up-heidi-cuts-jobs-weeks-after-raising-475-million-20261105-p61bl8.html,Series C,432,Australia,11/7/2026
+Phunware,Austin,8.0,11/4/2026,0.26,Other,https://www.sec.gov/Archives/edgar/data/1665300/000119312526455414/phun-20261104.htm,Post-IPO,87,United States,11/21/2026
 Block,SF Bay Area,,11/4/2026,,Finance,https://www.businessinsider.com/jack-dorsey-block-layoffs-second-round-job-cuts-cash-app-2026-11,Post-IPO,150,United States,11/7/2026
 Circle,New York City,,11/4/2026,0.05,Crypto,https://www.theblock.co/news/business/2026-11-04-circle-reports-865-million-in-q3-revenue-and-reserve-income-discloses-5-workforce-reduction-432671,Post-IPO,2800,United States,11/4/2026
 Explorium,"Tel Aviv, Non-U.S.",,11/4/2026,1.0,Data,https://www.calcalistech.com/ctechnews/article/skvs9uupme,Series C,125,Israel,11/7/2026
@@ -19,6 +86,7 @@ Squarespace,New York City,300.0,11/2/2026,0.19,Product,https://www.theverge.com/
 SUSE,"Nuremberg, Non-U.S.",190.0,11/2/2026,0.1,Infrastructure,https://www.theregister.com/software/2026/11/02/suse-to-cut-one-in-ten-employees-because-of-ai/5306950,Acquired,,Germany,11/4/2026
 Atera,"Tel Aviv, Non-U.S.",30.0,11/2/2026,0.1,Other,https://www.calcalistech.com/ctechnews/article/qcdholfjg,Series B,102,Israel,11/2/2026
 Netflix,"London, Non-U.S.",,11/2/2026,,Media,https://deadline.com/2026/11/netflix-uk-layoffs-anna-mallett-1000-layoffs-sarandos-1237211138/,Post-IPO,121900,United Kingdom,11/14/2026
+Xtend,"Tel Aviv, Non-U.S.",,11/2/2026,0.1,Other,https://www.calcalistech.com/ctechnews/article/zgne8yr11,Post-IPO,119,Israel,11/22/2026
 Ollie,San Diego,,10/30/2026,1.0,Consumer,https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/,Seed,7,United States,11/2/2026
 Innodata,"New Delhi, Non-U.S.",550.0,10/29/2026,,Data,https://www.ndtv.com/india-news/us-ai-company-innodata-cuts-nearly-550-jobs-in-india-employees-lose-laptop-access-12248583,Post-IPO,,India,11/2/2026
 Pipedrive,"Tallinn, Non-U.S.",267.0,10/29/2026,,Sales,https://news.err.ee/1610180296/estonian-unicorn-pipedrive-announces-major-restructuring-office-closures,Private Equity,90,Estonia,10/30/2026
@@ -26,6 +94,7 @@ Amazon,Seattle,250.0,10/28/2026,,Retail,https://www.reuters.com/business/world-a
 Dropbox,SF Bay Area,200.0,10/28/2026,0.09,Other,https://www.businessinsider.com/dropbox-layoffs-job-cuts-ceo-memo-ashraf-alkarmi-2026-10,Post-IPO,1700,United States,10/30/2026
 Front,SF Bay Area,,10/27/2026,,Support,https://www.linkedin.com/posts/droconnell_today-is-an-incredibly-painful-day-at-front-share-7520895373083869184-mLEd/,Series D,203,United States,10/28/2026
 SolarEdge,"Tel Aviv, Non-U.S.",200.0,10/26/2026,,Energy,https://www.calcalistech.com/ctechnews/article/q229s4f20,Post-IPO,155,Israel,10/27/2026
+Instacart,SF Bay Area,,10/26/2026,,Food,https://www.bloomberg.com/news/articles/2026-10-26/instacart-to-wind-down-smart-cart-business-amid-sale-talks,Post-IPO,2900,United States,12/19/2026
 Loop,Austin,63.0,10/22/2026,,Retail,https://www.linkedin.com/posts/hannah-bravo-545b9123_this-week-we-reorganized-loop-to-move-faster-share-7519092519092080641-mBW2/,Series B,125,United States,10/23/2026
 eBay,SF Bay Area,1100.0,10/21/2026,0.09,Retail,https://www.reuters.com/business/world-at-work/ebay-lay-off-9-workforce-push-simplify-operations-internal-memo-shows-2026-10-21/,Post-IPO,1200,United States,10/21/2026
 Electronic Arts,SF Bay Area,400.0,10/21/2026,0.03,Consumer,https://www.bloomberg.com/news/articles/2026-10-21/electronic-arts-to-cut-400-jobs-shut-down-bioware,Acquired,2,United States,10/21/2026
@@ -80,6 +149,7 @@ Orionx,"Santiago, Non-U.S.",,9/3/2026,1.0,Crypto,https://cryptobriefing.com/orio
 Zscaler,SF Bay Area,,9/3/2026,0.03,Security,https://www.wsj.com/business/earnings/zscaler-loss-narrows-as-revenue-soars-boosted-by-ai-8dceaf02,Post-IPO,148,United States,9/4/2026
 Uber,SF Bay Area,3300.0,9/2/2026,0.1,Transportation,https://www.bloomberg.com/news/articles/2026-09-02/uber-to-cut-3-300-jobs-in-company-overhaul-to-reduce-management-layers,Post-IPO,25200,United States,9/2/2026
 PayPal,"Bengaluru, Non-U.S.",220.0,9/2/2026,,Finance,https://www.reuters.com/world/india/paypal-cuts-220-india-jobs-part-previously-announced-restructuring-plan-source-2026-09-03/,Post-IPO,216,India,9/2/2026
+Bitvavo,"Amsterdam, Non-U.S.",,9/2/2026,,Crypto,https://bitvavo.com/en/news/bitvavo-restructures,Unknown,,Netherlands,12/6/2026
 Bizzabo,New York City,,9/2/2026,,Marketing,https://www.calcalistech.com/ctechnews/article/duz577shb,Series E,194,United States,9/4/2026
 Wonder,New York City,150.0,9/1/2026,0.07,Food,https://www.nrn.com/restaurant-technology/wonder-lays-off-7-of-staff-in-streamlining-effort,Series B,850,United States,9/4/2026
 Amazon,SF Bay Area,148.0,9/1/2026,,Retail,https://www.sfchronicle.com/tech/article/amazon-synopsys-tech-layoffs-22413103.php,Post-IPO,8100,United States,9/2/2026
@@ -88,6 +158,7 @@ Ascent Funding,San Diego,,9/1/2026,0.17,Finance,https://www.sandiegoville.com/20
 Zomato,"Hyderabad, Non-U.S.",250.0,8/31/2026,,Food,https://timesofindia.indiatimes.com/technology/tech-news/zomato-layoffs-250-jobs-cut-as-company-shuts-customer-support-centre-in-hyderabad/articleshow/133644813.cms,Series J,914,India,8/31/2026
 PayPal,"Dublin, Non-U.S.",164.0,8/31/2026,,Finance,https://www.thejournal.ie/paypal-ireland-layoffs-7147657-Aug2026/,Post-IPO,216,Ireland,8/31/2026
 Amazon,Seattle,121.0,8/31/2026,,Retail,https://www.geekwire.com/2026/amazon-lays-off-121-workers-across-corporate-and-fulfillment-jobs-in-washington-state/,Post-IPO,8100,United States,8/31/2026
+Bitsmedia,"Singapore, Non-U.S.",21.0,8/31/2026,,Other,https://www.techinasia.com/gobibacked-bitsmedia-lays-21-employees,Series A,20,Singapore,12/14/2026
 Satvacart,"Gurugram, Non-U.S.",,8/31/2026,1.0,Food,https://inc42.com/buzz/online-grocery-startup-satvacart-shuts-down-after-12-year-run/,Seed,2,India,8/31/2026
 Cubic3,"Dublin, Non-U.S.",70.0,8/28/2026,,Transportation,https://www.businesspost.ie/tech/softbank-backed-cubic3-to-axe-70-jobs-most-of-them-in-dublin/,Unknown,,Ireland,9/14/2026
 Even Healthcare,"Bengaluru, Non-U.S.",350.0,8/27/2026,0.3,Healthcare,https://entrackr.com/exclusive/exclusive-even-healthcare-lays-off-350-employees-12443475,Series A,91,India,8/28/2026
@@ -117,6 +188,7 @@ Salesforce,SF Bay Area,133.0,8/7/2026,,Sales,https://thenextweb.com/news/salesfo
 VideoAmp,Los Angeles,50.0,8/7/2026,0.2,Marketing,https://www.wsj.com/cmo-today/videoamp-cuts-staff-as-ai-agents-take-center-stage-ef6f44d1,Series F,456,United States,8/7/2026
 TikTok,Nashville,250.0,8/6/2026,,Consumer,https://www.nytimes.com/2026/08/05/technology/tiktok-layoffs-nashville.html,Acquired,,United States,8/6/2026
 Infineon,"Munich, Non-U.S.",98.0,8/6/2026,,Manufacturing,https://www.abc15.com/news/business/german-semiconductor-firm-shutters-mesa-plant-lays-off-workers,Post-IPO,1500,Germany,8/18/2026
+Dinii,"Tokyo, Non-U.S.",,8/6/2026,,Food,https://note.com/maochil/n/n82d307fe2264,Series B,,Japan,12/6/2026
 Etsy,New York City,220.0,8/5/2026,0.12,Retail,https://www.cnbc.com/2026/08/05/etsy-layoffs-q2-earnings.html,Post-IPO,97,United States,8/5/2026
 Google,SF Bay Area,52.0,8/5/2026,,Consumer,https://www.geekwire.com/2026/google-to-cut-52-employees-in-washington-state/,Post-IPO,26,United States,8/6/2026
 LegalZoom,Austin,,8/5/2026,0.13,Legal,https://finance.yahoo.com/markets/stocks/articles/legalzoom-com-inc-q2-2026-025809440.html,Post-IPO,952,United States,8/7/2026
@@ -324,6 +396,7 @@ Balancer Labs,"Lisbon, Non-U.S.",,3/24/2026,1.0,Crypto,https://www.coindesk.com/
 Flex AI,"Vancouver, Non-U.S.",,3/24/2026,1.0,Fitness,https://betakit.com/personal-training-app-flex-ai-is-shutting-down/,,,Canada,7/27/2026
 OpenText,"Waterloo, Non-U.S.",,3/24/2026,,Data,https://betakit.com/opentext-employees-report-job-cuts-tied-to-apparent-restructuring/,Post-IPO,1100,Canada,3/25/2026
 Spotify,"Stockholm, Non-U.S.",15.0,3/23/2026,,Media,https://variety.com/2026/digital/news/spotify-podcast-layoffs-the-ringer-spotify-studios-1236697019/,Post-IPO,2100,Sweden,3/25/2026
+Confluent,SF Bay Area,800.0,3/20/2026,0.2,Data,https://saasocalypse.com/analysis/ibm-confluent-acquisition-real-time-ai-layoffs,Post-IPO,455,United States,11/23/2026
 Gemini,New York City,,3/20/2026,0.3,Crypto,https://www.bloomberg.com/news/articles/2026-03-19/winklevosses-says-jobs-cuts-at-gemini-exchange-reach-30?embedded-checkout=true,Unknown,423,United States,3/22/2026
 Snowflake,SF Bay Area,70.0,3/19/2026,,Data,https://www.businessinsider.com/snowflake-layoffs-strategy-ai-growth-2026-3,Post-IPO,2900,United States,3/24/2026
 Crypto.com,"Singapore, Non-U.S.",,3/19/2026,0.12,Crypto,https://www.cnbc.com/2026/03/19/crypto-com-layoffs-12percent-ai-job-loss.html,Unknown,,Singapore,3/22/2026
@@ -337,6 +410,7 @@ OP Labs,New York City,20.0,3/12/2026,,Crypto,https://www.cryptotimes.io/2026/03/
 Atlassian,"Sydney, Non-U.S.",1600.0,3/11/2026,0.1,Other,https://au.finance.yahoo.com/news/atlassian-lay-off-1-600-212610757.html?guccounter=1,Post-IPO,210,Australia,3/11/2026
 InvestCloud,Los Angeles,150.0,3/10/2026,,Finance,https://citywire.com/ria/news/investcloud-lays-off-150-sources/a2485606,Private Equity,54,United States,3/17/2026
 Flipkart,"Bengaluru, Non-U.S.",500.0,3/6/2026,,Retail,https://inc42.com/buzz/flipkart-lays-off-about-500-employees-post-annual-performance-review/,Acquired,12900,India,3/7/2026
+FiscalNote,Washington D.C.,110.0,3/6/2026,0.25,Media,https://hoodline.com/2026/03/fiscalnote-axes-110-jobs-in-d-c-as-ai-shakeup-hits-home/,Series D,50,United States,12/6/2026
 SSense,"Montreal, Non-U.S.",215.0,3/5/2026,,Retail,https://betakit.com/ssense-cut-more-than-200-jobs-days-after-founders-won-bid-to-buy-back-company/,Series A,,Canada,3/7/2026
 Marketsource,Atlanta,57.0,3/5/2026,0.11,Sales,https://www.bizjournals.com/atlanta/news/2026/03/05/sales-accelerator-to-lay-off-dozens.html,Unknown,,United States,6/9/2026
 Supernal,Los Angeles,296.0,3/4/2026,0.8,Transportation,https://www.latimes.com/business/story/2026-03-04/irvine-startup-lays-off-close-to-300-employees,Unknown,,United States,3/7/2026
@@ -385,6 +459,7 @@ Moon Active,"Tel Aviv, Non-U.S.",110.0,1/27/2026,0.05,Consumer,https://www.calca
 Expedia,Seattle,,1/26/2026,,Travel,https://www.bizjournals.com/seattle/news/2026/01/26/expedia-layoffs-tech-team-interbay-travel.html,Post-IPO,3300,United States,1/28/2026
 Entropy,New York City,,1/25/2026,1.0,Crypto,https://www.theblock.co/post/386942/entropy-a16z-backed-decentralized-custody-startup-is-winding-down-and-returning-capital-to-investors,Seed,27,United States,1/26/2026
 Roof Stacks,"Istanbul, Non-U.S.",220.0,1/24/2026,,Consumer,https://www.yenicaggazetesi.com/erdoganin-mektup-arkadasinin-sirketinde-skandal-olay-yuzlerce-kisi-isten-cikarildi-995293h.htm,Seed,1,Turkey,5/25/2026
+Enphase Energy,SF Bay Area,160.0,1/23/2026,0.06,Energy,https://hr.economictimes.indiatimes.com/news/workplace-4-0/enphase-energy-to-layoff-about-320-employees/136042825,Post-IPO,116,United States,11/21/2026
 Autodesk,SF Bay Area,1000.0,1/22/2026,0.07,Other,https://www.reuters.com/business/world-at-work/autodesk-lay-off-about-7-workforce-2026-01-22/,Post-IPO,,United States,1/23/2026
 Shopify,"Ottawa, Non-U.S.",,1/22/2026,,Retail,https://betakit.com/shopify-makes-more-job-cuts-this-time-targeting-partnerships-division/,Post-IPO,122,Canada,1/26/2026
 Vimeo,New York City,,1/21/2026,,Consumer,https://www.businessinsider.com/vimeo-laying-off-staff-after-billion-sale-to-bending-spoons-2026-1,Post-IPO,450,United States,1/23/2026
@@ -536,6 +611,7 @@ Atlassian,"Sydney, Non-U.S.",150.0,7/30/2025,,Other,https://au.finance.yahoo.com
 Astra,"Bengaluru, Non-U.S.",106.0,7/28/2025,1.0,Sales,https://inc42.com/buzz/aravind-srinivas-backed-ai-startup-astra-shuts-operations/,Unknown,,India,8/5/2025
 Krutrim,"Bengaluru, Non-U.S.",100.0,7/28/2025,,AI,https://inc42.com/buzz/krutrim-lays-off-over-100-staff-in-fresh-job-cuts-report/,Unknown,304,India,7/30/2025
 Eyeo,"Cologne, Non-U.S.",,7/28/2025,0.4,,https://www.adexchanger.com/privacy/eyeo-names-new-ceo-cuts-40-of-staff-and-refocuses-the-business-on-privacy/,Unknown,,Germany,7/30/2025
+Napster,Norwalk,,7/27/2025,,AI,https://gamesbeat.com/napster-formerly-infinite-reality-lays-off-some-of-its-team-exclusive/,Unknown,3400,United States,11/29/2026
 Ohm Mobility,Bengaluru,,7/24/2025,1.0,Transportation,https://entrackr.com/snippets/ev-financing-startup-ohm-mobility-shuts-down-operations-9534248,Seed,,India,7/26/2025
 Tipalti,SF Bay Area,,7/24/2025,,Finance,https://www.calcalistech.com/ctechnews/article/syrnrsyvgg,Series F,565,United States,7/26/2025
 PlaxidityX,"Tel Aviv, Non-U.S.",65.0,7/23/2025,0.36,Security,https://www.calcalistech.com/ctechnews/article/rk1c9mclxl,Acquired,25,Israel,12/8/2025
@@ -952,6 +1028,7 @@ Cohere,"Toronto, Non-U.S.",20.0,7/23/2024,0.05,AI,https://fortune.com/2024/07/23
 Bluelearn,"Bengaluru, Non-U.S.",,7/22/2024,1.0,Education,https://www.moneycontrol.com/technology/elevation-capital-backed-edtech-startup-bluelearn-shuts-down-article-12774167.html#goog_rewarded,Seed,4,India,7/22/2024
 Magic Leap,Miami,75.0,7/19/2024,,Consumer,https://www.bloomberg.com/news/articles/2024-07-19/magic-leap-cuts-sales-marketing-teams-in-ar-about-face,Series E,4100,United States,7/19/2024
 Mercari U.S.,SF Bay Area,,7/19/2024,0.5,Retail,https://asia.nikkei.com/Business/Retail/Japan-marketplace-app-Mercari-lays-off-almost-half-its-U.S.-workforce,Subsidiary,,United States,7/20/2024
+Amdocs,St. Louis,1500.0,7/18/2024,0.05,Support,https://www.calcalistech.com/ctechnews/article/skg4nviur,Post-IPO,,United States,11/17/2026
 Aqua Security,Boston,50.0,7/17/2024,0.1,Security,https://www.calcalistech.com/ctechnews/article/rky00s7rd0,Series E,325,United States,7/18/2024
 EverC,"Tel Aviv, Non-U.S.",16.0,7/17/2024,0.1,Security,https://www.calcalistech.com/ctechnews/article/bjrddqr00r,Unknown,61,Israel,7/18/2024
 Lex,New York City,,7/17/2024,,Consumer,https://www.businessinsider.com/queer-social-network-lex-lays-off-staff-growth-startup-dating-2024-7,Seed,7,United States,7/18/2024
@@ -3349,6 +3426,7 @@ Artnight,"Berlin, Non-U.S.",26.0,8/31/2022,0.36,Retail,https://www.businessinsid
 Snagajob,Richmond,,8/31/2022,,HR,https://richmondbizsense.com/2022/08/31/snagajob-lays-off-dozens-in-richmond/,Unknown,221,United States,9/15/2022
 The Wing,New York City,,8/31/2022,1.0,Real Estate,https://www.theinformation.com/briefings/the-wing-a-controversial-co-working-startup-shuts-down,Series C,117,United States,8/31/2022
 Viamo,"Accra, Non-U.S.",,8/31/2022,,Other,https://techcabal.com/2022/08/31/viamo-lays-off-employees/,Unknown,,Ghana,12/21/2022
+Vurbl,Los Angeles,,8/31/2022,1.0,Consumer,https://podnews.net/directory/company/vurbl,Seed,1,United States,11/23/2026
 Electric,New York City,81.0,8/30/2022,,Other,https://www.electric.ai/blog/an-open-letter-from-the-ceo,Series D,212,United States,9/30/2022
 Immersive Labs,"Bristol, Non-U.S.",38.0,8/30/2022,0.1,Security,https://www.uktech.news/cybersecurity/immersive-labs-jobs-cuts-20220830,Series C,123,United Kingdom,9/1/2022
 Nate,New York City,30.0,8/30/2022,,Retail,https://www.theinformation.com/briefings/shopping-app-nate-making-fresh-round-of-job-cuts,Series A,47,United States,8/30/2022
@@ -4674,3 +4752,4 @@ HopSkipDrive,Los Angeles,8.0,3/13/2020,0.1,Transportation,https://layoffs.fyi/20
 Panda Squad,SF Bay Area,6.0,3/13/2020,0.75,Consumer,https://twitter.com/danielsinger/status/1238545571092160514,Seed,1,United States,4/17/2020
 Tamara Mellon,Los Angeles,20.0,3/12/2020,0.4,Retail,https://layoffs.fyi/list/tamara-mellon/,Series C,90,United States,3/31/2020
 EasyPost,Salt Lake City,75.0,3/11/2020,,Logistics,https://www.bizjournals.com/louisville/news/2020/03/11/logistics-company-ceasing-operations-planning.html,Series A,12,United States,3/31/2020
+VMware,SF Bay Area,,,,Infrastructure,https://www.sdxcentral.com/news/vmware-layoffs-hit-open-source-division-report/,Acquired,393,United States,12/14/2026
