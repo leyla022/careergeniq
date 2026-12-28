@@ -1,4 +1,7 @@
 company,location,total_laid_off,date,percentage_laid_off,industry,source,stage,funds_raised,country,date_added
+Flash AI,"Bengaluru, Non-U.S.",,12/21/2026,1.0,Retail,https://inc42.com/buzz/blume-backed-flash-ai-to-shut-down-after-failing-to-raise-fresh-capital/,Seed,12,India,12/23/2026
+Rail Vision,"Tel Aviv, Non-U.S.",,12/21/2026,,Transportation,https://www.calcalistech.com/ctechnews/article/hjkzdtubqg,Post-IPO,28,Israel,12/23/2026
+UniUni,"Vancouver, Non-U.S.",,12/21/2026,1.0,Logistics,https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded,Unknown,290,Canada,12/23/2026
 Beyond Meat,Los Angeles,38.0,12/18/2026,0.07,Food,https://agfundernews.com/beyond-meat-founder-ethan-brown-exits-ceo-role-company-cuts-7-of-workforce,Post-IPO,122,United States,12/19/2026
 PowerSchool,Sacramento,,12/16/2026,,Education,https://marketbrief.edweek.org/strategy-operations/powerschools-latest-restructuring-brings-more-layoffs-under-bain-capital/2026/12,Acquired,31,United States,12/19/2026
 Sitch,New York City,,12/16/2026,1.0,Consumer,https://www.businessinsider.com/ai-matchmaking-dating-app-sitch-shutting-down-a16z-2026-12,Seed,9,United States,12/19/2026
@@ -1452,6 +1455,7 @@ Orca Security,"Tel Aviv, Non-U.S.",60.0,1/3/2024,0.15,Security,https://www.calca
 Frontdesk,Milwaukee,200.0,1/2/2024,1.0,Travel,https://techcrunch.com/2024/01/02/short-term-rental-provider-frontdesk-lays-off-entire-staff-on-the-verge-of-shutting-down/,Unknown,26,United States,1/3/2024
 The Messenger,New York City,24.0,1/2/2024,,Media,https://www.nytimes.com/2024/01/02/business/media/the-messenger-news-layoffs.html,Unknown,,United States,1/3/2024
 Ocado,"London, Non-U.S.",1000.0,12/31/2023,,Food,https://www.thetimes.com/business-money/entrepreneurs/article/ocado-reduced-staff-numbers-amid-difficult-times-for-online-grocers-xrxknd58s,Post-IPO,2000,United Kingdom,7/26/2024
+Rail Vision,"Tel Aviv, Non-U.S.",12.0,12/31/2023,0.2,Transportation,https://www.calcalistech.com/ctechnews/article/hjkzdtubqg,Post-IPO,28,Israel,12/23/2026
 Bolt.Earth,"Bengaluru, Non-U.S.",,12/29/2023,0.2,Energy,https://inc42.com/buzz/exclusive-ev-charging-infra-provider-bolt-earth-fires-about-20-of-its-workforce/,Series B,24,India,1/2/2024
 Strake,Boulder,,12/28/2023,1.0,Infrastructure,https://www.linkedin.com/posts/aryounce_it-saddens-me-to-announce-that-the-company-activity-7146247081442041856-lvdx/,Unknown,,United States,1/2/2024
 Paytm,"Noida, Non-U.S.",1000.0,12/25/2023,,Finance,https://timesofindia.indiatimes.com/business/india-business/paytm-announces-layoffs-aims-to-streamline-operations-and-reduce-costs/articleshow/106260763.cms?from=mdr,Unknown,,India,12/26/2023
